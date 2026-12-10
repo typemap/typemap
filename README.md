@@ -27,5 +27,3 @@ building things for the internet.
 #### discord
 
 [![Discord](https://lanyard.cnrad.dev/api/1176080227034734646?theme=dark&bg=0d1117&borderRadius=6px&idleMessage=Currently%20doing%20nothing)](https://discord.com/users/1176080227034734646)
-
-[discord](https://discord.com/users/1176080227034734646) · [website](https://exordic.cc)
