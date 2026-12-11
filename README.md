@@ -22,7 +22,7 @@ building things for the internet.
 - [**veyn.bio**](https://veyn.bio) — identity, redefined.
 - [**dollz.lol**](https://dollz.lol) — file sharing.
 - [**exordic.cc**](https://exordic.cc) — independent software studio.
-- **veil** — privacy-first browser.
+- **unlisted** — privacy-first tool-kit.
 
 #### discord
 
