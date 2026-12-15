@@ -1,6 +1,26 @@
-hey, i'm **prom.**
+<a href="https://roven.lol"><img src="images/header.png" alt="prom. building things for the internet." width="100%"></a>
 
-building things for the internet.
+hey, i'm **prom.** i build websites, desktop apps, discord bots and random side projects.
+
+#### now: [unlisted](https://github.com/UnlistdSc)
+
+a privacy-first tool-kit for windows. no account, no telemetry.
+
+<p>
+  <a href="https://github.com/typemap/unlisted-browser"><img src="images/browser.png" alt="browser" width="32%"></a>
+  <a href="https://github.com/typemap/unlisted-mail"><img src="images/mail.png" alt="mail" width="32%"></a>
+  <a href="https://github.com/UnlistdSc/unlistd-ide"><img src="images/ide.png" alt="ide" width="32%"></a>
+</p>
+
+- **browser** — chromium pages, native rust interface. [download](https://github.com/typemap/unlisted-releases/releases/latest) · [source](https://github.com/typemap/unlisted-browser)
+- **mail** — one inbox for gmail, imap and unlisted addresses. [download](https://github.com/typemap/unlisted-mail/releases/latest) · [source](https://github.com/typemap/unlisted-mail)
+- **ide** — a small code editor that runs vs code extensions. [source](https://github.com/UnlistdSc/unlistd-ide)
+
+#### also
+
+- [**veyn.bio**](https://veyn.bio) — identity, redefined.
+- [**dollz.lol**](https://dollz.lol) — file sharing.
+- [**exordic.cc**](https://exordic.cc) — independent software studio.
 
 #### stack
 
@@ -16,13 +36,6 @@ building things for the internet.
   <img src="https://cdn.simpleicons.org/cloudflare/AAAAAA" width="25" alt="Cloudflare" /> &nbsp;
   <img src="https://cdn.simpleicons.org/linux/AAAAAA" width="25" alt="Linux" />
 </p>
-
-#### projects
-
-- [**veyn.bio**](https://veyn.bio) — identity, redefined.
-- [**dollz.lol**](https://dollz.lol) — file sharing.
-- [**exordic.cc**](https://exordic.cc) — independent software studio.
-- **unlisted** — privacy-first tool-kit.
 
 #### discord
 
