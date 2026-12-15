@@ -7,13 +7,13 @@ hey, i'm **prom.** i build websites, desktop apps, discord bots and random side 
 a privacy-first tool-kit for windows. no account, no telemetry.
 
 <p>
-  <a href="https://github.com/typemap/unlisted-browser"><img src="images/browser.png" alt="browser" width="32%"></a>
-  <a href="https://github.com/typemap/unlisted-mail"><img src="images/mail.png" alt="mail" width="32%"></a>
+  <a href="https://github.com/UnlistdSc/unlisted-browser"><img src="images/browser.png" alt="browser" width="32%"></a>
+  <a href="https://github.com/UnlistdSc/unlisted-mail"><img src="images/mail.png" alt="mail" width="32%"></a>
   <a href="https://github.com/UnlistdSc/unlistd-ide"><img src="images/ide.png" alt="ide" width="32%"></a>
 </p>
 
-- **browser** — chromium pages, native rust interface. [download](https://github.com/typemap/unlisted-releases/releases/latest) · [source](https://github.com/typemap/unlisted-browser)
-- **mail** — one inbox for gmail, imap and unlisted addresses. [download](https://github.com/typemap/unlisted-mail/releases/latest) · [source](https://github.com/typemap/unlisted-mail)
+- **browser** — chromium pages, native rust interface. [download](https://github.com/typemap/unlisted-releases/releases/latest) · [source](https://github.com/UnlistdSc/unlisted-browser)
+- **mail** — one inbox for gmail, imap and unlisted addresses. [download](https://github.com/UnlistdSc/unlisted-mail/releases/latest) · [source](https://github.com/UnlistdSc/unlisted-mail)
 - **ide** — a small code editor that runs vs code extensions. [source](https://github.com/UnlistdSc/unlistd-ide)
 
 #### also
